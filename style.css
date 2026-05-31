@@ -1,154 +1,84 @@
-/* Body */
 body {
-  font-family: "Inter", sans-serif;
-  background-color: #fff8f0;
-  color: #2c2c2c;
-  margin: 0;
-  padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF8F0;
+    color: #2C2C2C;
+    margin: 0;
 }
 
-/* Header */
 header {
-  background-color: #5b3a29;
-  color: white;
-  text-align: center;
-  padding: 20px;
-}
-
-/* Headings */
-h1,
-h2,
-h3 {
-  font-family: "Playfair Display", serif;
-  color: #0c0c0c;
-}
-
-/* Navigation */
-nav {
-  margin-top: 10px;
+    background-color: #5B3A29;
+    color: white;
+    text-align: center;
+    padding: 15px;
 }
 
 nav a {
-  color: white;
-  text-decoration: none;
-  margin: 0 15px;
-  font-weight: 500;
+    color: white;
+    text-decoration: none;
+    margin: 10px;
 }
 
-/* Banner */
 .banner {
-  width: 100%;
-  height: 450px;
-  object-fit: cover;
-  display: block;
+    width: 100%;
+    height: auto;
 }
 
-/* Sections */
 section {
-  background-color: white;
-  margin: 20px;
-  padding: 20px;
-  border: 1px solid #e8ddd2;
+    background-color: white;
+    margin: 20px;
+    padding: 15px;
+}
+h1{
+    color: #FFF8F0;
+}
+ h2 {
+    color: #5B3A29;
 }
 
-/* Paragraphs */
-p {
-  color: #6b6b6b;
-  line-height: 1.8;
+p, ul {
+    color: #6B6B6B;
 }
 
-/* Lists */
-ul {
-  margin-left: 20px;
-  color: #6b6b6b;
-}
-
-/* Forms */
 form {
-  background-color: white;
-  width: 400px;
-  margin: 30px auto;
-  padding: 20px;
-  border: 1px solid #e8ddd2;
-}
-
-label {
-  font-weight: bold;
-  color: #5b3a29;
+    background-color: white;
+    width: 350px;
+    margin: 20px auto;
+    padding: 15px;
 }
 
 input {
-  width: 100%;
-  padding: 10px;
-  margin-top: 5px;
-  margin-bottom: 15px;
-  border: 1px solid #ccc;
+    width: 100%;
+    padding: 5px;
+    margin: 5px 0 10px;
 }
 
 input[type="submit"] {
-  background-color: #f4a261;
-  color: white;
-  border: none;
-  cursor: pointer;
-  font-weight: bold;
+    background-color: #F4A261;
+    color: white;
+    border: none;
+    padding: 8px;
 }
 
-/* Tables */
 table {
-  width: 100%;
-  border-collapse: collapse;
-  background-color: white;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
 }
 
 th {
-  background-color: #5b3a29;
-  color: white;
+    background-color: #5B3A29;
+    color: white;
 }
 
-th,
-td {
-  border: 1px solid #ddd;
-  padding: 12px;
-  text-align: center;
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
 }
 
-/* Book Images */
-table img {
-  width: 100px;
-  height: 140px;
-  object-fit: cover;
-}
-
-/* Buttons */
-button {
-  background-color: #f4a261;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  cursor: pointer;
-}
-/* Success Message */
-.success {
-  color: #2e7d32;
-  font-weight: bold;
-}
-
-/* Error Message */
-.error {
-  color: #c62828;
-  font-weight: bold;
-}
-
-/* Footer */
 footer {
-  background-color: #5b3a29;
-  color: white;
-  text-align: center;
-  padding: 15px;
-  margin-top: 30px;
-}
-
-/* Muted Text */
-.small-text {
-  color: #6b6b6b;
+    background-color: #5B3A29;
+    color: white;
+    text-align: center;
+    padding: 10px;
 }
